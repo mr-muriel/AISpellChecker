@@ -137,5 +137,5 @@ NVIDIA, DeepSeek, Mistral, Claude, OpenAI, OpenRouter или свой серве
 ---
 
 <div align="center">
-<sub>Пишите грамотно без лишних усилий · <a href="https://github.com/mr-muriel/MultiClipboard">MultiClipboard</a> — история буфера обмена от того же автора</sub>
+<sub>Другие программы автора: <a href="https://github.com/mr-muriel/MultiClipboard">MultiClipboard</a> — история буфера обмена · <a href="https://github.com/mr-muriel/AutoCopy">AutoCopy</a> — копирование без Ctrl+C</sub>
 </div>
